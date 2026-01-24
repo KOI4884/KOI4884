@@ -53,7 +53,7 @@ Atualmente atuo como **Estagiário de TI**, com foco em suporte técnico, infrae
   <img src="https://images.credly.com/size/110x110/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" alt="Introduction to IoT" width="120px"/>
 </a>
 
-<a href="https://www.credly.com/badges/f76a710f-bf42-4960-b40d-1879f8b3236b/public_url" target="_blank">
+<a href="https://www.credly.com/badges/0b4614af-65d5-4844-98cf-56882c7d1581/public_url" target="_blank">
   <img src="https://images.credly.com/size/110x110/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" alt="Introduction to Modern AI" width="120px"/>
 </a>
 
@@ -87,13 +87,13 @@ Atualmente atuo como **Estagiário de TI**, com foco em suporte técnico, infrae
 
 - 🏠 **[Casa Inteligente para Deficientes Auditivos](https://github.com/KOI4884/Projeto-Casa)**
   - *Automação residencial com Arduino e ESP8266 focada em acessibilidade (Sinalização visual de alertas).*
-- 🖥️ **[Administração de Servidores Windows](LINK_DO_REPOSITORIO)**
+- 🖥️ **[Administração de Servidores Windows]**
   - *Scripts e documentação de configuração de AD, DNS, DHCP e GPOs.*
-- 📊 **[Monitoramento On-Premises (Zabbix & Grafana)](LINK_DO_REPOSITORIO)**
+- 📊 **[Monitoramento On-Premises (Zabbix & Grafana)]**
   - *Dashboards de infraestrutura e coleta de dados via SNMP.*
 - ☁️ **[Infraestrutura Multi-Cloud (AWS & Azure)](https://github.com/KOI4884/PROJETO-MULTI-CLOUD-AZURE-AWS)**
   - *Implementação de serviços de nuvem para o projeto Commercloud.*
-- 🔒 **[Rede Zero Trust (Cisco Packet Tracer)](LINK_DO_REPOSITORIO)**
+- 🔒 **[Rede Zero Trust (Cisco Packet Tracer)]**
   - *Simulação de segmentação de rede e ACLs estritas.*
 
 <br>
