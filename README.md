@@ -33,20 +33,37 @@ Atualmente atuo como **Estagiário de TI**, com foco em suporte técnico, infrae
 
 ### 🧱 **Fortinet**
 <a href="https://www.credly.com/badges/370f73ed-2acd-4f69-8fb9-c158fe9c4885/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/20082fc1-94af-4773-9df0-28856b566748/image.png" alt="Associate Cybersecurity" width="110px"/>
+  <img src="https://images.credly.com/size/340x340/images/20082fc1-94af-4773-9df0-28856b566748/image.png" alt="Associate Cybersecurity" width="120px"/>
 </a>
+
 <a href="https://www.credly.com/badges/589dff36-82ee-4bf1-a014-f2dd5854188a/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/92f41b16-a144-41e5-a5ab-f853faaf0939/blob" alt="FortiGate 7.6 Operator" width="110px"/>
+  <img src="https://images.credly.com/size/340x340/images/92f41b16-a144-41e5-a5ab-f853faaf0939/blob" alt="FortiGate 7.6 Operator" width="120px"/>
 </a>
 
 ### 🌐 **CISCO**
 <a href="https://www.credly.com/badges/e769e815-1a68-4d82-807b-38dd6fd24f04/public_url" target="_blank">
-  <img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" alt="CCNA SRWE" width="110px"/>
+  <img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" alt="CCNA SRWE" width="120px"/>
+</a>
+
+<a href="https://www.credly.com/badges/e3db2393-5e9e-4087-b6b2-e6ef645220c4/public_url" target="_blank">
+  <img src="https://images.credly.com/images/19e742ef-13be-4d26-87ed-ac8f5fd0643c/image.png" alt="Computer Hardware Basics" width="120px"/>
+</a>
+
+<a href="https://www.credly.com/badges/3e1e22db-9251-4b68-8984-27dce5823aae" target="_blank">
+  <img src="https://images.credly.com/size/340x340/images/dcdf1a3c-2594-4f4c-a33a-050b4bca58b5/image.png" alt="Operating Systems Basics" width="120px"/>
 </a>
 
 ### ☁️ **AWS**
 <a href="https://www.credly.com/badges/197cfad6-7f0f-4dfd-bf8c-1f634d6c8211/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" alt="AWS Cloud Practitioner" width="110px"/>
+  <img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" alt="AWS Cloud Practitioner" width="120px"/>
+</a>
+
+<a href="https://www.credly.com/badges/197cfad6-7f0f-4dfd-bf8c-1f634d6c8211/public_url" target="_blank">
+  <img src="https://images.credly.com/size/340x340/images/7f7ea828-a10d-44f8-8baa-58a9c1af7671/blob" alt="AWS Cloud Security Foundations" width="120px"/>
+</a>
+
+<a href="https://www.credly.com/badges/93c4f69d-c4d6-4c24-8db6-873977acedf8/public_url" target="_blank">
+  <img src="https://images.credly.com/size/340x340/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob" alt="AWS Cloud Developing" width="120px"/>
 </a>
 
 ## 📂 Principais Projetos
