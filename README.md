@@ -45,6 +45,10 @@ Atualmente atuo como **Estagiário de TI**, com foco em suporte técnico, infrae
   <img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" alt="CCNA SRWE" width="120px"/>
 </a>
 
+<a href="https://www.credly.com/badges/3e1e22db-9251-4b68-8984-27dce5823aae" target="_blank">
+  <img src="https://images.credly.com/size/340x340/images/dcdf1a3c-2594-4f4c-a33a-050b4bca58b5/image.png" alt="Operating Systems Basics" width="120px"/>
+</a>
+
 <a href="https://www.credly.com/badges/a87bef39-8305-433b-9ad5-ff6b55deece4/public_url" target="_blank">
   <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Introduction to Cybersecurity" width="120px"/>
 </a>
@@ -59,10 +63,6 @@ Atualmente atuo como **Estagiário de TI**, com foco em suporte técnico, infrae
 
 <a href="https://www.credly.com/badges/0b4614af-65d5-4844-98cf-56882c7d1581/public_url" target="_blank">
   <img src="https://images.credly.com/size/110x110/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob" alt="Computer Hardware Basics" width="120px"/>
-</a>
-
-<a href="https://www.credly.com/badges/3e1e22db-9251-4b68-8984-27dce5823aae" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/dcdf1a3c-2594-4f4c-a33a-050b4bca58b5/image.png" alt="Operating Systems Basics" width="120px"/>
 </a>
 
 <a href="https://www.credly.com/badges/95e15163-de5b-47a3-bf26-3e4c3d8b227d/public_url" target="_blank">
