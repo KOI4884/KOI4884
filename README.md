@@ -1,11 +1,10 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=2000&pause=1000&center=true&vCenter=true&multiline=true&color=377AFF&width=1000&height=120&lines=Ol%C3%A1%2C+Meu+nome+%C3%A9+Jo%C3%A3o+Gustavo;Infraestrutura+%7C+Blue+Team+%7C+Cloud;Bem-vindo+ao+meu+Laborat%C3%B3rio!+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=2000&pause=1000&center=true&vCenter=true&multiline=true&color=377AFF&width=780&height=100&lines=Ol%C3%A1%2C+Meu+nome+%C3%A9+Jo%C3%A3o+Gustavo;Infraestrutura+%7C+Blue+Team+%7C+Cloud;Bem-vindo+ao+meu+Laborat%C3%B3rio!+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
   </a>
-
-  <br>
-  <img src="https://i.imgur.com/pBW7YiY.gif" width="140px" alt="Blastoise GIF" />
   
+  <img src="https://i.imgur.com/pBW7YiY.gif" width="120px" alt="Blastoise GIF" />
+
   <p><strong>Infraestrutura de Redes | Blue Team & Defesa Cibernética | Cloud Security</strong></p>
 </div>
 
@@ -20,8 +19,6 @@ Sou **Técnico em Redes de Computadores** formado e atualmente graduando no **En
 - 🛡️ **Superior de Tecnologia em Segurança Cibernética** – Faculdade SENAI de Tecnologia *(Cursando)*
 - 💻 **Técnico em Redes de Computadores** – SENAI Paulo Antonio Skaf *(Concluído)*
 
----
-
 ## 🛠️ Tech Stack & Ferramentas
 <div align="center">
   <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,debian,mint,vim,nginx,windows,powershell,vscode,grafana,prometheus,bash,git,azure,aws,python">
@@ -32,8 +29,6 @@ Sou **Técnico em Redes de Computadores** formado e atualmente graduando no **En
   <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white">
 </div>
 
----
-
 ## 🏅 Certificações (Badges)
 
 ### 🧱 Fortinet
@@ -41,7 +36,8 @@ Sou **Técnico em Redes de Computadores** formado e atualmente graduando no **En
   <a href="https://www.credly.com/badges/370f73ed-2acd-4f69-8fb9-c158fe9c4885/public_url" target="_blank" style="margin: 10px;">
     <img src="https://images.credly.com/size/340x340/images/20082fc1-94af-4773-9df0-28856b566748/image.png" width="130px" alt="Associate Cybersecurity">
   </a>
-  &emsp; <a href="https://www.credly.com/badges/589dff36-82ee-4bf1-a014-f2dd5854188a/public_url" target="_blank" style="margin: 10px;">
+  &emsp;
+  <a href="https://www.credly.com/badges/589dff36-82ee-4bf1-a014-f2dd5854188a/public_url" target="_blank" style="margin: 10px;">
     <img src="https://images.credly.com/size/340x340/images/92f41b16-a144-41e5-a5ab-f853faaf0939/blob" width="130px" alt="FortiGate Operator">
   </a>
 </div>
@@ -91,8 +87,6 @@ Sou **Técnico em Redes de Computadores** formado e atualmente graduando no **En
     <img src="https://images.credly.com/size/340x340/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob" width="120px" alt="AWS Dev">
   </a>
 </div>
-
----
 
 ## 📂 Projetos em Destaque
 
