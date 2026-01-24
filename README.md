@@ -1,8 +1,9 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=1500&pause=750&center=true&vCenter=true&multiline=true&color=377AFF&width=642&height=130&lines=Ol%C3%A1+%2C+Meu+nome+%C3%A9+Jo%C3%A3o+Gustavo;Infraestrutura+%7C+Blue+Team+%7C+Cloud;Bem-vindo+ao+meu+Laborat%C3%B3rio!+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=2000&pause=1000&center=true&vCenter=true&multiline=true&color=377AFF&width=1000&height=120&lines=Ol%C3%A1%2C+Meu+nome+%C3%A9+Jo%C3%A3o+Gustavo;Infraestrutura+%7C+Blue+Team+%7C+Cloud;Bem-vindo+ao+meu+Laborat%C3%B3rio!+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG" />
   </a>
 
+  <br>
   <img src="https://i.imgur.com/pBW7YiY.gif" width="140px" alt="Blastoise GIF" />
   
   <p><strong>Infraestrutura de Redes | Blue Team & Defesa Cibernética | Cloud Security</strong></p>
@@ -35,93 +36,61 @@ Sou **Técnico em Redes de Computadores** formado e atualmente graduando no **En
 
 ## 🏅 Certificações (Badges)
 
-### 🌐 Cisco Networking Academy
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://www.credly.com/badges/e769e815-1a68-4d82-807b-38dd6fd24f04/public_url">
-        <img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" width="110px"><br>
-        <b>CCNA: SRWE</b>
-      </a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://www.credly.com/badges/a87bef39-8305-433b-9ad5-ff6b55deece4/public_url">
-        <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="110px"><br>
-        <b>Cybersecurity Intro</b>
-      </a>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://www.credly.com/badges/f76a710f-bf42-4960-b40d-1879f8b3236b/public_url">
-        <img src="https://images.credly.com/size/110x110/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" width="110px"><br>
-        <b>Intro to IoT</b>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="#">
-        <img src="https://images.credly.com/size/110x110/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" width="110px" style="filter: grayscale(100%); opacity: 0.5;"><br>
-        <b>Modern AI (Link Pendente)</b>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.credly.com/badges/0b4614af-65d5-4844-98cf-56882c7d1581/public_url">
-        <img src="https://images.credly.com/size/110x110/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob" width="110px"><br>
-        <b>Hardware Basics</b>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://www.credly.com/badges/3e1e22db-9251-4b68-8984-27dce5823aae">
-        <img src="https://images.credly.com/size/340x340/images/dcdf1a3c-2594-4f4c-a33a-050b4bca58b5/image.png" width="110px"><br>
-        <b>OS Basics</b>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://www.credly.com/badges/95e15163-de5b-47a3-bf26-3e4c3d8b227d/public_url">
-        <img src="https://images.credly.com/size/110x110/images/8bf3e17f-1982-4539-a1f7-ba85c749407a/blob" width="110px"><br>
-        <b>Learn-A-Thon 2025</b>
-      </a>
-    </td>
-    <td></td> <td></td> </tr>
-</table>
+### 🧱 Fortinet
+<div align="center">
+  <a href="https://www.credly.com/badges/370f73ed-2acd-4f69-8fb9-c158fe9c4885/public_url" target="_blank" style="margin: 10px;">
+    <img src="https://images.credly.com/size/340x340/images/20082fc1-94af-4773-9df0-28856b566748/image.png" width="130px" alt="Associate Cybersecurity">
+  </a>
+  &emsp; <a href="https://www.credly.com/badges/589dff36-82ee-4bf1-a014-f2dd5854188a/public_url" target="_blank" style="margin: 10px;">
+    <img src="https://images.credly.com/size/340x340/images/92f41b16-a144-41e5-a5ab-f853faaf0939/blob" width="130px" alt="FortiGate Operator">
+  </a>
+</div>
 
-### 🧱 Fortinet & AWS
-<table>
-  <tr>
-    <td align="center" width="20%">
-      <a href="https://www.credly.com/badges/370f73ed-2acd-4f69-8fb9-c158fe9c4885/public_url">
-        <img src="https://images.credly.com/size/340x340/images/20082fc1-94af-4773-9df0-28856b566748/image.png" width="100px"><br>
-        <b>Associate Cyber</b>
-      </a>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://www.credly.com/badges/589dff36-82ee-4bf1-a014-f2dd5854188a/public_url">
-        <img src="https://images.credly.com/size/340x340/images/92f41b16-a144-41e5-a5ab-f853faaf0939/blob" width="100px"><br>
-        <b>FortiGate Operator</b>
-      </a>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://www.credly.com/badges/197cfad6-7f0f-4dfd-bf8c-1f634d6c8211/public_url">
-        <img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="100px"><br>
-        <b>AWS Foundations</b>
-      </a>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://www.credly.com/badges/7eadc2c9-a969-4764-92ed-4e907daad5f5/public_url">
-        <img src="https://images.credly.com/size/340x340/images/7f7ea828-a10d-44f8-8baa-58a9c1af7671/blob" width="100px"><br>
-        <b>AWS Security</b>
-      </a>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://www.credly.com/badges/93c4f69d-c4d6-4c24-8db6-873977acedf8/public_url">
-        <img src="https://images.credly.com/size/340x340/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob" width="100px"><br>
-        <b>AWS Dev</b>
-      </a>
-    </td>
-  </tr>
-</table>
+### 🌐 Cisco Networking Academy
+<div align="center">
+  <a href="https://www.credly.com/badges/e769e815-1a68-4d82-807b-38dd6fd24f04/public_url" target="_blank">
+    <img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" width="120px" alt="CCNA SRWE">
+  </a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/a87bef39-8305-433b-9ad5-ff6b55deece4/public_url" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="120px" alt="Cyber Intro">
+  </a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/f76a710f-bf42-4960-b40d-1879f8b3236b/public_url" target="_blank">
+    <img src="https://images.credly.com/size/110x110/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" width="120px" alt="IoT">
+  </a>
+  <br><br>
+  <a href="#" target="_blank" title="Link Pendente">
+    <img src="https://images.credly.com/size/110x110/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" width="120px" style="filter: grayscale(100%); opacity: 0.5;" alt="AI (Pendente)">
+  </a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/0b4614af-65d5-4844-98cf-56882c7d1581/public_url" target="_blank">
+    <img src="https://images.credly.com/size/110x110/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob" width="120px" alt="Hardware">
+  </a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/3e1e22db-9251-4b68-8984-27dce5823aae" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/dcdf1a3c-2594-4f4c-a33a-050b4bca58b5/image.png" width="120px" alt="OS Basics">
+  </a>
+  <br><br>
+  <a href="https://www.credly.com/badges/95e15163-de5b-47a3-bf26-3e4c3d8b227d/public_url" target="_blank">
+    <img src="https://images.credly.com/size/110x110/images/8bf3e17f-1982-4539-a1f7-ba85c749407a/blob" width="120px" alt="Learn-A-Thon">
+  </a>
+</div>
+
+### ☁️ AWS
+<div align="center">
+  <a href="https://www.credly.com/badges/197cfad6-7f0f-4dfd-bf8c-1f634d6c8211/public_url" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="120px" alt="AWS Foundations">
+  </a>
+  &emsp;
+  <a href="https://www.credly.com/badges/7eadc2c9-a969-4764-92ed-4e907daad5f5/public_url" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/7f7ea828-a10d-44f8-8baa-58a9c1af7671/blob" width="120px" alt="AWS Security">
+  </a>
+  &emsp;
+  <a href="https://www.credly.com/badges/93c4f69d-c4d6-4c24-8db6-873977acedf8/public_url" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob" width="120px" alt="AWS Dev">
+  </a>
+</div>
 
 ---
 
