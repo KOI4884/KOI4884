@@ -111,3 +111,11 @@ Atualmente atuo como **Estagiário de TI**, com foco em suporte técnico, infrae
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=KOI4884&theme=blue-navy&short_numbers=true&mode=weekly">
 </div>
+
+<h4 align="center">
+   Obrigado por visitar! 🚀
+   <div>
+    <img src="https://komarev.com/ghpvc/?username=KOI4884">
+  <div>
+</h4>
+
