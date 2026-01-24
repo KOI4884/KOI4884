@@ -7,81 +7,69 @@
 </div>
 
 ## 🧠 Sobre Mim
-Atualmente atuo como **Estagiário de TI**, com foco em **manutenção de computadores, infraestrutura de redes e administração de servidores Windows**. Tenho grande interesse em **Segurança da Informação, Computação em Nuvem e Automação de Infraestrutura**, buscando sempre aplicar **boas práticas**, aprender continuamente e contribuir para ambientes de TI **seguros, escaláveis e eficientes**.
+Atualmente atuo como **Estagiário de TI**, com foco em suporte técnico, infraestrutura de redes e administração de sistemas. Sou apaixonado por **Blue Team e Defesa Cibernética**.
+
+💡 **Diferencial:** Mantenho um **Homelab** pessoal rodando **Proxmox** em servidor Xeon, onde simulo ambientes corporativos, configuro Firewalls (Fortigate/pfSense) e pratico monitoramento com Zabbix/Grafana.
 
 ## 🎓 Formação Acadêmica
-- **Tecnólogo em Segurança da Informação** – FATEC São Caetano do Sul – Antonio Russo *(2025 – 2028, em andamento)*  
-- **Técnico em Redes de Computadores** – SENAI Paulo Antonio Skaf *(conclusão prevista: Dezembro/2025)*  
+- **Superior de Tecnologia em Segurança Cibernética** – Faculdade SENAI de Tecnologia *(Início: Fev/2026 – Previsão: Dez/2028)*
+- **Técnico em Redes de Computadores** – SENAI Paulo Antonio Skaf *(Concluído em Dezembro/2025)*
 
 <div style="display: inline_block">
  <h2>  🛠️ Tech Stack </h2>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,kali,ubuntu,debian,mint,vim,nginx,windows,powershell,vscode,grafana,prometheus">
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,kali,ubuntu,debian,mint,vim,nginx,windows,powershell,vscode,grafana,prometheus,bash,git">
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Azure-blue?style=for-the-badge&logo=microsoft%20azure&logoColor=blue&labelColor=FFFFFF&link=https%3A%2F%2Fimages.app.goo.gl%2FK7PN1jYJd57x4q7A8">
-  <img src="https://img.shields.io/badge/AWS-000.svg?style=for-the-badge&logo=amazon-aws&logoColor=white">
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEUUSERNAME">
+  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white">
+  <img src="https://img.shields.io/badge/Azure-blue?style=for-the-badge&logo=microsoft%20azure&logoColor=blue&labelColor=FFFFFF">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Zabbix-D60000?style=for-the-badge&logo=zabbix&logoColor=white">
 </p>
 
 <div style="display: inline_block">
-  <h2> Badges </h2>
+  <h2> 🏅 Certificações & Badges </h2>
 
 ### 🧱 **Fortinet**
-
 <a href="https://www.credly.com/badges/370f73ed-2acd-4f69-8fb9-c158fe9c4885/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/20082fc1-94af-4773-9df0-28856b566748/image.png" alt="Associate Cybersecurity" width="120px"/>
+  <img src="https://images.credly.com/size/340x340/images/20082fc1-94af-4773-9df0-28856b566748/image.png" alt="Associate Cybersecurity" width="110px"/>
 </a>
-
 <a href="https://www.credly.com/badges/589dff36-82ee-4bf1-a014-f2dd5854188a/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/92f41b16-a144-41e5-a5ab-f853faaf0939/blob" alt="FortiGate 7.6 Operator" width="120px"/>
+  <img src="https://images.credly.com/size/340x340/images/92f41b16-a144-41e5-a5ab-f853faaf0939/blob" alt="FortiGate 7.6 Operator" width="110px"/>
 </a>
 
 ### 🌐 **CISCO**
-
 <a href="https://www.credly.com/badges/e769e815-1a68-4d82-807b-38dd6fd24f04/public_url" target="_blank">
-  <img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" alt="CCNA SRWE" width="120px"/>
-</a>
-
-<a href="https://www.credly.com/badges/e3db2393-5e9e-4087-b6b2-e6ef645220c4/public_url" target="_blank">
-  <img src="https://images.credly.com/images/19e742ef-13be-4d26-87ed-ac8f5fd0643c/image.png" alt="Computer Hardware Basics" width="120px"/>
-</a>
-
-<a href="https://www.credly.com/badges/3e1e22db-9251-4b68-8984-27dce5823aae" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/dcdf1a3c-2594-4f4c-a33a-050b4bca58b5/image.png" alt="Operating Systems Basics" width="120px"/>
+  <img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" alt="CCNA SRWE" width="110px"/>
 </a>
 
 ### ☁️ **AWS**
-
 <a href="https://www.credly.com/badges/197cfad6-7f0f-4dfd-bf8c-1f634d6c8211/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" alt="AWS Cloud Practitioner" width="120px"/>
+  <img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" alt="AWS Cloud Practitioner" width="110px"/>
 </a>
 
-<a href="https://www.credly.com/badges/7eadc2c9-a969-4764-92ed-4e907daad5f5/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/7f7ea828-a10d-44f8-8baa-58a9c1af7671/blob" alt="AWS Cloud Security Foundations" width="120px"/>
-</a>
+## 📂 Principais Projetos
+> *Clique no nome para acessar o repositório*
 
-<a href="https://www.credly.com/badges/93c4f69d-c4d6-4c24-8db6-873977acedf8/public_url" target="_blank">
-  <img src="https://images.credly.com/size/340x340/images/7f7ea828-a10d-44f8-8baa-58a9c1af7671/blob" alt="AWS Cloud Developing" width="120px"/>
-</a>
+- 🏠 **[Casa Inteligente para Deficientes Auditivos](LINK_DO_REPOSITORIO)**
+  - *Automação residencial com Arduino e ESP8266 focada em acessibilidade (Sinalização visual de alertas).*
+- 🖥️ **[Administração de Servidores Windows](LINK_DO_REPOSITORIO)**
+  - *Scripts e documentação de configuração de AD, DNS, DHCP e GPOs.*
+- 📊 **[Monitoramento On-Premises (Zabbix & Grafana)](LINK_DO_REPOSITORIO)**
+  - *Dashboards de infraestrutura e coleta de dados via SNMP.*
+- ☁️ **[Infraestrutura Multi-Cloud (AWS & Azure)](LINK_DO_REPOSITORIO)**
+  - *Implementação de serviços de nuvem para o projeto Commercloud.*
+- 🔒 **[Rede Zero Trust (Cisco Packet Tracer)](LINK_DO_REPOSITORIO)**
+  - *Simulação de segmentação de rede e ACLs estritas.*
 
-## Projetos 
-  - Projeto casa inteligente voltada a PCDs (Deficientes auditivos) - Grupo SmartHome
-  - Administração de Servidores Windows
-  - Monitoramento on premises com o uso de Zabbix & Grafana
-  - Infraestrutura em Nuvem usando AWS e Azure (Commercloud)
-  - Infraestrutura de rede no Packet Tracer zero trust
-    
 <br>
 
 ## 📫 Vamos nos conectar?
 <div align="center">
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaogustavodasilva/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KOI4884)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=html5&logoColor=white)](https://koi4884.github.io/Portfolio/)
 
 </div>
 
@@ -90,10 +78,3 @@ Atualmente atuo como **Estagiário de TI**, com foco em **manutenção de comput
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=KOI4884&theme=blue-navy&short_numbers=true&mode=weekly">
 </div>
-
-<h4 align="center">
-   Obrigado por visitar! 🚀
-   <div>
-    <img src="https://komarev.com/ghpvc/?username=KOI4884">
-  <div>
-</h4>
