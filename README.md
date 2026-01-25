@@ -90,15 +90,19 @@ Sou **Técnico em Redes de Computadores** formado e atualmente graduando no **En
 
 ## 📂 Projetos em Destaque
 
-### 🛡️ [Arquitetura Zero Trust (Packet Tracer)](LINK_DO_REPOSITORIO)
+### 🏢 [Data Center On-Premises (Infra & Windows)](https://github.com/KOI4884/Infraestrutura-DataCenter-OnPremises)
+> **Stack:** Windows Server 2019, AD DS, Hyper-V, Cabeamento Estruturado (TIA-568).
+Projeto "Full-Stack" de infraestrutura: do planejamento físico (montagem de racks e passagem de cabos) à configuração lógica de serviços de rede e identidade corporativa.
+
+### 🛡️ [Arquitetura Zero Trust (Packet Tracer)]
 > **Stack:** Cisco IOS, ACLs, VLAN Segmentation, Firewalling.
 Simulação avançada de segmentação de rede baseada no modelo **"Zero Trust"**. Implementação de ACLs rigorosas e isolamento de zonas críticas para impedir movimentação lateral de ameaças.
 
-### 📊 [Observabilidade & NOC (Zabbix/Grafana)](LINK_DO_REPOSITORIO)
+### 📊 [Observabilidade & NOC (Zabbix/Grafana)]
 > **Stack:** Zabbix, Grafana, Prometheus, Linux, SNMP.
 Arquitetura de monitoramento proativo para **Alta Disponibilidade**. Dashboards em Grafana consumindo dados do Zabbix para análise de tráfego em tempo real e detecção de anomalias.
 
-### 🪟 [Hardening Windows Server](LINK_DO_REPOSITORIO)
+### 🪟 [Hardening Windows Server]
 > **Stack:** Windows Server 2019, AD DS, GPO, PowerShell.
 Implementação de domínio corporativo focada em **Segurança e Identidade**. Configuração de GPOs para restrição de acesso (Princípio do Menor Privilégio) e auditoria de logs.
 
