@@ -38,7 +38,11 @@ Sou **Técnico em Redes de Computadores** formado e atualmente graduando no **En
   </a>
   &emsp;
   <a href="https://www.credly.com/badges/589dff36-82ee-4bf1-a014-f2dd5854188a/public_url" target="_blank" style="margin: 10px;">
-    <img src="https://images.credly.com/size/340x340/images/92f41b16-a144-41e5-a5ab-f853faaf0939/blob" width="130px" alt="FortiGate Operator">
+    <img src="https://images.credly.com/size/340x340/images/453a3ef3-b400-4840-91b1-2f1f5157e015/blob" width="130px" alt="FortiGate Operator">
+  </a>
+  &emsp;
+  <a href="https://www.credly.com/badges/56a5457f-e86d-4c37-aab9-2856be1fd7dd/public_url" target="_blank" style="margin: 10px;">
+    <img src="https://images.credly.com/size/110x110/images/7ca06297-1543-4ed2-b9fc-7f0af8635700/blob" width="130px" alt="NSE 3 Certified">
   </a>
 </div>
 
@@ -85,6 +89,13 @@ Sou **Técnico em Redes de Computadores** formado e atualmente graduando no **En
   &emsp;
   <a href="https://www.credly.com/badges/93c4f69d-c4d6-4c24-8db6-873977acedf8/public_url" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob" width="120px" alt="AWS Dev">
+  </a>
+</div>
+
+### 🖥️ IBM SkillsBuild
+<div align="center">
+  <a href="https://www.credly.com/badges/67e8b987-bec2-4ff6-9d43-57b63585b032/public_url" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/50b96632-6cbb-40b7-ac0e-b83f49ff7f94/image.png" width="120px" alt="Cybersecurity Fundamentals">
   </a>
 </div>
 
